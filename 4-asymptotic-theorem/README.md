@@ -8,6 +8,7 @@ du dépôt [MFG-4-asymptotic-theorem](https://github.com/StarFrizzy/MFG-4-asympt
 
 | Figure (`figures/`) | Script |
 |---|---|
+| `fig_ellipses_compensation.pdf` | [`notebooks/fig_ellipses_compensation.ipynb`](notebooks/fig_ellipses_compensation.ipynb) |
 | `fig_path.pdf` | [`notebooks/fig_path.ipynb`](notebooks/fig_path.ipynb) |
 | `fig_sym_circle.pdf` | [`notebooks/fig_sym_circle.ipynb`](notebooks/fig_sym_circle.ipynb) |
 | `fig_sym_elliptic.pdf` | [`notebooks/fig_sym_elliptic.ipynb`](notebooks/fig_sym_elliptic.ipynb) |

@@ -13,6 +13,5 @@ du dépôt [MFG-0-geometric-framework](https://github.com/StarFrizzy/MFG-0-geome
 | `fig_squares_side.pdf` | `notebooks/fig_squares_side.ipynb` |
 | `fig_ellipses_fixed.pdf` | `notebooks/fig_ellipses_fixed.ipynb` |
 | `fig_squares_oa.pdf` | `notebooks/fig_squares_oa.ipynb` |
-| `fig_ellipses_compensation.pdf` | `notebooks/fig_ellipses_compensation.ipynb` |
 | `questions/fig_centre_position.pdf` | `notebooks/questions/fig_centre_position.ipynb` |
 | `questions/fig_study_domain_choices.pdf` | `notebooks/questions/fig_study_domain_choices.ipynb` |
