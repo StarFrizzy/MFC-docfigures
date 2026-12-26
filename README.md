@@ -1,1 +1,1 @@
-# MFG-docfigures
+# MFC-docfigures
