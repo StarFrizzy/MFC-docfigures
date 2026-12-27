@@ -8,4 +8,4 @@ et destinées à être chargées dans ces notebooks.
 
 | Fichier | Contenu | Utilisé par |
 |---|---|---|
-| `circle_functional.py` | Fonctionnelle $\mathcal{S}$ de la construction circulaire, domaine et domaine d'étude | `2-circle-construction/notebooks/fig_S_3d_chambers.ipynb`, `2-circle-construction/notebooks/questions/fig_S_3d_domain.ipynb` |
+| `circle_functional.py` | Fonctionnelle $\mathcal{S}$ de la construction circulaire, domaine et domaine d'étude | `2-circle-construction/notebooks/fig_S_3d_chambers.ipynb`, `2-circle-construction/notebooks/questions/fig_S_3d_domain.ipynb` (et leurs copies dans `2-draft-circle-construction/`) |
