@@ -14,5 +14,7 @@ du dépôt [MFC-2-circle-construction](https://github.com/StarFrizzy/MFC-2-circl
 | `fig_S_fold.pdf` | [`notebooks/fig_S_fold.ipynb`](notebooks/fig_S_fold.ipynb) |
 | `fig_S_rays_vertex.pdf` | [`notebooks/fig_S_rays_vertex.ipynb`](notebooks/fig_S_rays_vertex.ipynb) |
 | `fig_S_rays_equilateral.pdf` | [`notebooks/fig_S_rays_equilateral.ipynb`](notebooks/fig_S_rays_equilateral.ipynb) |
+| `fig_S_rays_obtuse.pdf` | [`notebooks/fig_S_rays_obtuse.ipynb`](notebooks/fig_S_rays_obtuse.ipynb) |
+| `fig_S_pencils.pdf` | [`notebooks/fig_S_pencils.ipynb`](notebooks/fig_S_pencils.ipynb) |
 | `fig_S_level_curves.pdf` | [`notebooks/fig_S_level_curves.ipynb`](notebooks/fig_S_level_curves.ipynb) |
 | `questions/fig_S_3d_domain.pdf` | [`notebooks/questions/fig_S_3d_domain.ipynb`](notebooks/questions/fig_S_3d_domain.ipynb) |
